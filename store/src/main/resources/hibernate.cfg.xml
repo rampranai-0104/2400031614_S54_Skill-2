@@ -27,5 +27,6 @@
         <mapping class="com.klu.store.entity.Product"/>
 
 
+
     </session-factory>
 </hibernate-configuration>
